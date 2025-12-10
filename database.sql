@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS banjir;
+USE banjir;
+
+CREATE TABLE IF NOT EXISTS sensor_data (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    water_level FLOAT NOT NULL,
+    flow_rate FLOAT NOT NULL,
+    recorded_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
